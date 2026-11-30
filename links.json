@@ -78,6 +78,14 @@
   },
   "links": [
     {
+      "date": "2026-11-30",
+      "title": "Palantir PySpark Style Guide",
+      "note": "Write clean PySpark: UDFs, joins, window frames, chaining",
+      "tag": "GitHub",
+      "cat": "Spark",
+      "url": "https://github.com/palantir/pyspark-style-guide"
+    },
+    {
       "date": "2026-11-25",
       "title": "dbdiagram.io",
       "note": "Draw a star schema for free: type code, get the diagram",
