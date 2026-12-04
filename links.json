@@ -78,6 +78,22 @@
   },
   "links": [
     {
+      "date": "2026-12-04",
+      "title": "DP-700 exam voucher request form",
+      "note": "100% voucher for eligible people. Apply by 10 Dec, 85%+ practice score needed. Limited, not guaranteed",
+      "tag": "Site",
+      "cat": "Data Eng",
+      "url": "https://aka.ms/dd/cert100"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "DP-700 Fabric Data Engineer certification",
+      "note": "Official Microsoft exam page: intermediate level, SQL, PySpark, KQL",
+      "tag": "Guide",
+      "cat": "Data Eng",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/"
+    },
+    {
       "date": "2026-11-30",
       "title": "Palantir PySpark Style Guide",
       "note": "Write clean PySpark: UDFs, joins, window frames, chaining",
