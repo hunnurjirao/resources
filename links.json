@@ -78,6 +78,14 @@
   },
   "links": [
     {
+      "date": "2026-12-13",
+      "title": "Explain Plan viewer",
+      "note": "Paste a SQL EXPLAIN plan, see it as a graph. Runs in your browser",
+      "tag": "Tool",
+      "cat": "SQL",
+      "url": "https://explain.tabularis.dev"
+    },
+    {
       "date": "2026-12-08",
       "title": "ExplainShell",
       "note": "Paste a Linux command, see what each word and option does",
