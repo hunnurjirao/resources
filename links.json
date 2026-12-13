@@ -8,7 +8,7 @@
   "lakebench": {
     "title": "LakeBench",
     "url": "https://lakebench.in",
-    "pitch": "Learn and practise data engineering in your browser. No cluster. No install. Just the tab.",
+    "pitch": "Learn and practise data engineering in your browser, now with video courses. No cluster. No install. Just the tab.",
     "stats": [
       {
         "n": 200,
@@ -19,8 +19,8 @@
         "label": "practice problems"
       },
       {
-        "n": 30,
-        "label": "notebooks"
+        "n": 160,
+        "label": "videos"
       }
     ],
     "tags": [
@@ -30,6 +30,8 @@
       "PySpark"
     ],
     "features": [
+      "Video courses: Fundamentals, SQL and PySpark, 115 episodes",
+      "Video lecture for every day of the 45-day plan",
       "Predict the output, then run it",
       "Interview-style practice problems",
       "Timed mock interviews with scoring",
@@ -37,6 +39,16 @@
       "Jobs board and progress tracker"
     ],
     "buttons": [
+      {
+        "title": "Video courses",
+        "url": "https://lakebench.in/courses",
+        "new": true
+      },
+      {
+        "title": "45-day plan",
+        "url": "https://lakebench.in/45-day-data-engineer-plan",
+        "tag": "▶ VIDEOS"
+      },
       {
         "title": "Free studio",
         "url": "https://lakebench.in/studio"
